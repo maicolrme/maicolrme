@@ -205,4 +205,20 @@ Strong experience in **fintech and blockchain**, working with Ethereum and Solan
 - **[Team4Labs_demo_1](https://team4labs.apps.maicolrme.dev)**  
   Team4Labs_demo_1: web application built by Maicol Romero.  
 
+
+- **[Hotelsolis](https://hotelsolis.app2.maicolrme.dev)**  
+  Hotelsolis: web application built by Maicol Romero.  
+
+
+- **[Eventi](https://eventi.app2.maicolrme.dev)**  
+  Eventi: web application built by Maicol Romero.  
+
+
+- **[Barbershop](https://barbershop.app2.maicolrme.dev)**  
+  Barbershop: web application built by Maicol Romero.  
+
+
+- **[Foro](https://foro.app2.maicolrme.dev)**  
+  Foro: web application built by Maicol Romero.  
+
 <!-- PROYECTOS:FIN -->
