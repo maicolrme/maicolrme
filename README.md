@@ -221,4 +221,8 @@ Strong experience in **fintech and blockchain**, working with Ethereum and Solan
 - **[Foro](https://foro.app2.maicolrme.dev)**  
   Foro: web application built by Maicol Romero.  
 
+
+- **[Salado](https://singlevendor.app2.maicolrme.dev)**  
+  Salado: web application built by Maicol Romero. Built with React, Vite, WebRTC, WebSocket and NestJs.  
+
 <!-- PROYECTOS:FIN -->
