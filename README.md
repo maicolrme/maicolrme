@@ -106,8 +106,8 @@ Strong experience in **fintech and blockchain**, working with Ethereum and Solan
   Collaborative workspace platform with Kanban boards, shared docs, file management, and team communication. Built with Nuxt 4, Laravel, PostgreSQL, Redis and DigitalOcean.  
 
 
-- **[Exchanger21](https://exc21.apps.maicolrme.dev)**  
-  Cryptocurrency exchange with matching engine, P2P marketplace, and real-time trading events. Built with AdonisJS, Nuxt 4, MySQL, Redis and Docker.  
+- **[Exchanger26](https://exchanger26.app2.maicolrme.dev)**  
+  Cryptocurrency exchange with matching engine, P2P marketplace, and real-time trading events. Built with AdonisJS, Go, Nuxt 4, MySQL, Redis and Docker.  
 
 
 - **[P2P Market](http://p2pmarket.devsee.pro)**  
@@ -116,10 +116,6 @@ Strong experience in **fintech and blockchain**, working with Ethereum and Solan
 
 - **[DateOnline](https://dateonline.apps.maicolrme.dev)**  
   Premium classifieds and dating application with verified listings worldwide by category and city. Built with Laravel 11, Tailwind, Alpine.js and MySQL.  
-
-
-- **[FoodShop](https://foodshop-vue.vercel.app/)**  
-  Sistema de gestión de pedidos para restaurantes y negocios. App Android tipo Glovo, panel para cocineros, impresión de tickets y control de órdenes en tiempo real. Built with Vue.js, Android, Node.js and REST API.  
 
 
 - **[SimpleWallet](https://simple-wallet.apps.maicolrme.dev)**  
